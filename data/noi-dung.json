@@ -1,0 +1,2211 @@
+{
+ "phien_ban": 1,
+ "cai_dat": {
+  "hotline": "0931 867 735",
+  "hotline_ten": "Ms Ngô Đồng",
+  "giao_nhan": "0764 779 333",
+  "zalo": "0931 867 735",
+  "email": "congtymocan@gmail.com",
+  "gio": "8:30 – 17:30, Thứ 2 – Thứ 7",
+  "nghi": "Nghỉ Chủ nhật, lễ, Tết",
+  "van_phong": "2/90/23 Thiên Phước, Quận Tân Bình, TP.HCM",
+  "xuong": "156/3/5 Lê Đình Cẩn, Tân Tạo, TP.HCM",
+  "bia_1": "Thiết kế, gia công, in ấn",
+  "bia_2": "giá gốc tận xưởng",
+  "bia_mota": "15 năm in ấn phẩm văn phòng, ấn phẩm quảng cáo và ấn phẩm bao bì cho doanh nghiệp. Thế mạnh của xưởng là lịch bàn, bồi bìa cứng, hộp cứng, sổ lò xo và notebook các loại.",
+  "bia_y": [
+   "Xưởng sản xuất riêng, không qua trung gian",
+   "Máy móc gia công độc quyền",
+   "Nhận đơn lớn, đơn vừa và nhỏ"
+  ],
+  "so_nam": "15",
+  "so_doi_tac": "+2.000",
+  "gioi_thieu": "Công Ty TNHH Thương Mại và Dịch Vụ Mộc Ấn là đơn vị chuyên thiết kế, gia công và in ấn tại TP. Hồ Chí Minh, hoạt động trong ngành 15 năm.\n\nMộc Ấn vận hành xưởng sản xuất riêng và chủ động toàn bộ quy trình, từ thiết kế, in ấn đến gia công sau in. Công ty phục vụ khách hàng doanh nghiệp và cá nhân tại TP.HCM và các khu vực lân cận.\n\nKhu vực phục vụ trực tiếp: Quận Tân Bình, Quận 11, Quận 10, Quận Tân Phú. Mộc Ấn vẫn nhận đơn hàng từ các khu vực khác."
+ },
+ "danh_muc": [
+  {
+   "s": "an-pham-van-phong",
+   "n": "Ấn phẩm văn phòng",
+   "d": "Sổ lò xo, notebook, folder, namecard, bao thư, giấy tiêu đề, biểu mẫu.",
+   "k": "book",
+   "anh": "",
+   "an": false
+  },
+  {
+   "s": "an-pham-quang-cao",
+   "n": "Ấn phẩm quảng cáo",
+   "d": "Catalogue, hồ sơ năng lực, tờ gấp, tờ rơi, voucher, thiệp, menu.",
+   "k": "catalogue",
+   "anh": "",
+   "an": false
+  },
+  {
+   "s": "bao-bi",
+   "n": "Ấn phẩm bao bì",
+   "d": "Hộp cứng, hộp giấy, túi giấy, mác treo in thương hiệu.",
+   "k": "hardbox",
+   "anh": "",
+   "an": false
+  },
+  {
+   "s": "lich-tet",
+   "n": "Lịch Tết",
+   "d": "Lịch để bàn, lịch treo, bao lì xì theo mẫu có sẵn hoặc thiết kế riêng.",
+   "k": "desk",
+   "anh": "",
+   "an": false
+  },
+  {
+   "s": "tem-nhan",
+   "n": "Tem nhãn",
+   "d": "Decal giấy, decal nhựa, tem kraft, tem xi, tem vỡ bảo hành.",
+   "k": "label",
+   "anh": "",
+   "an": false
+  },
+  {
+   "s": "gia-cong-sau-in",
+   "n": "Gia công sau in",
+   "d": "Bồi lịch bàn, bồi bìa cứng, đóng lỗ, đóng cuốn lò xo.",
+   "k": "lam",
+   "anh": "",
+   "an": false
+  },
+  {
+   "s": "may-moc",
+   "n": "Máy móc Mộc Ấn",
+   "d": "Máy móc độc quyền phục vụ gia công sau in tại xưởng.",
+   "k": "robot",
+   "anh": "",
+   "an": false
+  }
+ ],
+ "san_pham": [
+  {
+   "s": "so-lo-xo",
+   "dm": "an-pham-van-phong",
+   "n": "Sổ lò xo",
+   "d": "Sổ đóng lò xo in logo doanh nghiệp, đóng cuốn tại xưởng.",
+   "ct": "Ruột sổ được đục lỗ rồi luồn lò xo kép nên sổ mở phẳng 360 độ, dễ viết và dễ xé trang. Bìa in logo, có thể thêm vài trang giới thiệu công ty ở đầu sổ.",
+   "qc": [
+    [
+     "Kích thước",
+     "A4, A5, A6 hoặc theo yêu cầu"
+    ],
+    [
+     "Ruột sổ",
+     "Giấy Ford 70 đến 100 gsm, kẻ ngang, ô ly hoặc in theo mẫu riêng"
+    ],
+    [
+     "Bìa",
+     "Giấy dày cán màng, bìa nhựa hoặc bìa cứng bồi"
+    ],
+    [
+     "Gáy",
+     "Lò xo kép, màu theo lựa chọn"
+    ],
+    [
+     "Số lượng",
+     "Nhận đơn lớn, đơn vừa và nhỏ"
+    ],
+    [
+     "Giá",
+     "Liên hệ để nhận báo giá"
+    ]
+   ],
+   "anh": [
+    "p/so-lo-xo.jpg"
+   ],
+   "mh": true,
+   "k": "book",
+   "vd": [
+    "v02",
+    "v05"
+   ],
+   "nb": 4,
+   "an": false
+  },
+  {
+   "s": "notebook",
+   "dm": "an-pham-van-phong",
+   "n": "Notebook",
+   "d": "Notebook các loại, bìa cứng hoặc bìa mềm, theo yêu cầu.",
+   "ct": "Notebook làm quà tặng doanh nghiệp, in hoặc ép logo lên bìa. Có thể thêm dây thun giữ sổ và ruy băng đánh dấu trang.",
+   "qc": [
+    [
+     "Kích thước",
+     "Phổ biến A5, hoặc theo yêu cầu"
+    ],
+    [
+     "Bìa",
+     "Bìa cứng bồi giấy in, bìa da PU hoặc bìa mềm"
+    ],
+    [
+     "Ruột sổ",
+     "Giấy Ford hoặc giấy kem, kẻ ngang, chấm bi hoặc để trơn"
+    ],
+    [
+     "Gia công",
+     "Ép kim, dập chìm logo, dây thun, ruy băng"
+    ],
+    [
+     "Số lượng",
+     "Nhận đơn lớn, đơn vừa và nhỏ"
+    ],
+    [
+     "Giá",
+     "Liên hệ để nhận báo giá"
+    ]
+   ],
+   "anh": [
+    "p/notebook.jpg"
+   ],
+   "mh": true,
+   "k": "notebook",
+   "vd": [
+    "v02"
+   ],
+   "nb": 5,
+   "an": false
+  },
+  {
+   "s": "so-tay-bia-cung",
+   "dm": "an-pham-van-phong",
+   "n": "Sổ tay bìa cứng",
+   "d": "Sổ tay bồi bìa cứng làm quà tặng doanh nghiệp.",
+   "ct": "Bìa sổ được bồi lên carton cứng nên chắc tay và giữ dáng lâu. Đây là công đoạn thế mạnh của xưởng Mộc Ấn.",
+   "qc": [
+    [
+     "Kích thước",
+     "A5, A6 hoặc theo yêu cầu"
+    ],
+    [
+     "Bìa",
+     "Carton cứng bồi giấy in, cán màng"
+    ],
+    [
+     "Gáy",
+     "Keo gáy, may chỉ hoặc lò xo"
+    ],
+    [
+     "Gia công",
+     "Ép kim, dập nổi, dập chìm logo"
+    ],
+    [
+     "Số lượng",
+     "Nhận đơn lớn, đơn vừa và nhỏ"
+    ],
+    [
+     "Giá",
+     "Liên hệ để nhận báo giá"
+    ]
+   ],
+   "anh": [
+    "p/so-tay-bia-cung.jpg"
+   ],
+   "mh": true,
+   "k": "hardbook",
+   "vd": [
+    "v07"
+   ],
+   "nb": 0,
+   "an": false
+  },
+  {
+   "s": "folder",
+   "dm": "an-pham-van-phong",
+   "n": "Folder",
+   "d": "Bìa kẹp hồ sơ in thương hiệu.",
+   "ct": "Bìa kẹp hồ sơ dùng khi gửi báo giá, hợp đồng, tài liệu hội nghị. Mặt trong có tay gấp giữ giấy và khe cài danh thiếp.",
+   "qc": [
+    [
+     "Kích thước",
+     "Khoảng 22 × 31 cm khi gấp, đựng vừa giấy A4"
+    ],
+    [
+     "Chất liệu",
+     "Giấy couche hoặc ivory 250 đến 300 gsm"
+    ],
+    [
+     "Kiểu",
+     "Một tay gấp hoặc hai tay gấp, có khe cài namecard"
+    ],
+    [
+     "Gia công",
+     "Cán màng mờ hoặc bóng, cấn bế, ép kim"
+    ],
+    [
+     "Số lượng",
+     "Nhận đơn lớn, đơn vừa và nhỏ"
+    ],
+    [
+     "Giá",
+     "Liên hệ để nhận báo giá"
+    ]
+   ],
+   "anh": [
+    "p/folder.jpg"
+   ],
+   "mh": true,
+   "k": "folder",
+   "vd": [],
+   "nb": 0,
+   "an": false
+  },
+  {
+   "s": "namecard",
+   "dm": "an-pham-van-phong",
+   "n": "Namecard",
+   "d": "Danh thiếp cho cá nhân và doanh nghiệp.",
+   "ct": "Danh thiếp in offset cho số lượng lớn hoặc in kỹ thuật số cho số lượng ít. Nhiều lựa chọn giấy và gia công để tạo điểm nhấn.",
+   "qc": [
+    [
+     "Kích thước",
+     "Chuẩn 9 × 5,4 cm"
+    ],
+    [
+     "Chất liệu",
+     "Couche 300 gsm, giấy mỹ thuật, giấy nhựa"
+    ],
+    [
+     "In",
+     "Một mặt hoặc hai mặt"
+    ],
+    [
+     "Gia công",
+     "Cán màng, bo góc, ép kim, dập nổi, dập chìm"
+    ],
+    [
+     "Số lượng",
+     "Nhận đơn lớn, đơn vừa và nhỏ"
+    ],
+    [
+     "Giá",
+     "Liên hệ để nhận báo giá"
+    ]
+   ],
+   "anh": [
+    "p/namecard.jpg"
+   ],
+   "mh": true,
+   "k": "namecard",
+   "vd": [],
+   "nb": 0,
+   "an": false
+  },
+  {
+   "s": "bao-thu",
+   "dm": "an-pham-van-phong",
+   "n": "Bao thư",
+   "d": "Phong bì in logo và địa chỉ công ty, đủ ba cỡ thông dụng.",
+   "ct": "Bao thư in sẵn logo, địa chỉ và thông tin liên hệ giúp thư từ, chứng từ gửi đi đồng bộ với nhận diện thương hiệu.",
+   "qc": [
+    [
+     "Cỡ nhỏ",
+     "12 × 22 cm, đựng tờ A4 gấp ba"
+    ],
+    [
+     "Cỡ trung",
+     "16 × 23 cm, đựng tờ A4 gấp đôi"
+    ],
+    [
+     "Cỡ lớn",
+     "25 × 35 cm, đựng tờ A4 để nguyên"
+    ],
+    [
+     "Chất liệu",
+     "Giấy Ford 100 đến 120 gsm hoặc giấy kraft"
+    ],
+    [
+     "Tùy chọn",
+     "Cửa sổ kính, keo dán miệng"
+    ],
+    [
+     "Số lượng",
+     "Nhận đơn lớn, đơn vừa và nhỏ"
+    ],
+    [
+     "Giá",
+     "Liên hệ để nhận báo giá"
+    ]
+   ],
+   "anh": [
+    "p/bao-thu.jpg"
+   ],
+   "mh": true,
+   "k": "envelope",
+   "vd": [],
+   "nb": 0,
+   "an": false
+  },
+  {
+   "s": "giay-tieu-de",
+   "dm": "an-pham-van-phong",
+   "n": "Giấy tiêu đề",
+   "d": "Giấy A4 in sẵn logo và thông tin công ty cho công văn, hợp đồng, báo giá.",
+   "ct": "Giấy tiêu đề (letterhead) in sẵn logo ở đầu trang và thông tin công ty ở chân trang, dùng cho công văn, báo giá, hợp đồng.",
+   "qc": [
+    [
+     "Kích thước",
+     "A4 (21 × 29,7 cm)"
+    ],
+    [
+     "Chất liệu",
+     "Giấy Ford 80 đến 100 gsm, in và viết đều tốt"
+    ],
+    [
+     "In",
+     "Một màu hoặc nhiều màu, một mặt"
+    ],
+    [
+     "Số lượng",
+     "Nhận đơn lớn, đơn vừa và nhỏ"
+    ],
+    [
+     "Giá",
+     "Liên hệ để nhận báo giá"
+    ]
+   ],
+   "anh": [
+    "p/giay-tieu-de.jpg"
+   ],
+   "mh": true,
+   "k": "letter",
+   "vd": [],
+   "nb": 0,
+   "an": false
+  },
+  {
+   "s": "giay-ghi-chu",
+   "dm": "an-pham-van-phong",
+   "n": "Giấy ghi chú",
+   "d": "Xấp giấy note in logo, dán keo đầu, xé từng tờ.",
+   "ct": "Xấp giấy ghi chú in logo đặt trên bàn làm việc, quầy lễ tân, phòng họp. Mỗi tờ xé ra đều mang tên thương hiệu.",
+   "qc": [
+    [
+     "Kích thước",
+     "A5, A6, vuông 10 × 10 cm hoặc theo yêu cầu"
+    ],
+    [
+     "Chất liệu",
+     "Giấy Ford 70 đến 80 gsm"
+    ],
+    [
+     "Đóng xấp",
+     "Dán keo đầu, thường 50 hoặc 100 tờ mỗi xấp, có bìa lót cứng"
+    ],
+    [
+     "Số lượng",
+     "Nhận đơn lớn, đơn vừa và nhỏ"
+    ],
+    [
+     "Giá",
+     "Liên hệ để nhận báo giá"
+    ]
+   ],
+   "anh": [
+    "p/giay-ghi-chu.jpg"
+   ],
+   "mh": true,
+   "k": "notepad",
+   "vd": [],
+   "nb": 0,
+   "an": false
+  },
+  {
+   "s": "bieu-mau",
+   "dm": "an-pham-van-phong",
+   "n": "Biểu mẫu, hóa đơn nhiều liên",
+   "d": "Phiếu thu chi, phiếu giao nhận, hóa đơn bán lẻ in giấy 2 đến 3 liên.",
+   "ct": "Biểu mẫu in trên giấy tự nhân bản (carbonless): viết ở liên trên, nét chữ tự hiện xuống các liên dưới mà không cần giấy than.",
+   "qc": [
+    [
+     "Số liên",
+     "2 liên hoặc 3 liên, mỗi liên một màu giấy"
+    ],
+    [
+     "Kích thước",
+     "A4, A5 hoặc theo mẫu"
+    ],
+    [
+     "Đóng quyển",
+     "Thường 50 bộ mỗi quyển, có bìa"
+    ],
+    [
+     "Gia công",
+     "Đánh số nhảy, bấm răng cưa để xé"
+    ],
+    [
+     "Số lượng",
+     "Nhận đơn lớn, đơn vừa và nhỏ"
+    ],
+    [
+     "Giá",
+     "Liên hệ để nhận báo giá"
+    ]
+   ],
+   "anh": [
+    "p/bieu-mau.jpg"
+   ],
+   "mh": true,
+   "k": "form",
+   "vd": [],
+   "nb": 0,
+   "an": false
+  },
+  {
+   "s": "catalogue",
+   "dm": "an-pham-quang-cao",
+   "n": "Catalogue",
+   "d": "Catalogue giới thiệu sản phẩm và năng lực công ty.",
+   "ct": "Catalogue giới thiệu sản phẩm và năng lực công ty. Xưởng tư vấn số trang, loại giấy và kiểu đóng gáy theo nội dung và ngân sách.",
+   "qc": [
+    [
+     "Kích thước",
+     "A4, A5, đứng hoặc ngang"
+    ],
+    [
+     "Bìa",
+     "Giấy couche 250 đến 300 gsm, cán màng"
+    ],
+    [
+     "Ruột",
+     "Giấy couche 120 đến 150 gsm"
+    ],
+    [
+     "Đóng gáy",
+     "Ghim giữa, dán keo gáy hoặc lò xo"
+    ],
+    [
+     "Gia công bìa",
+     "Phủ UV định hình, ép kim, dập nổi"
+    ],
+    [
+     "Số lượng",
+     "Nhận đơn lớn, đơn vừa và nhỏ"
+    ],
+    [
+     "Giá",
+     "Liên hệ để nhận báo giá"
+    ]
+   ],
+   "anh": [
+    "p/catalogue.jpg"
+   ],
+   "mh": true,
+   "k": "catalogue",
+   "vd": [],
+   "nb": 0,
+   "an": false
+  },
+  {
+   "s": "brochure",
+   "dm": "an-pham-quang-cao",
+   "n": "Brochure",
+   "d": "Brochure gấp giới thiệu dịch vụ, chương trình bán hàng.",
+   "ct": "Tờ gấp giới thiệu dịch vụ, chương trình bán hàng. Đường cấn sẵn giúp nếp gấp thẳng và không nứt mực.",
+   "qc": [
+    [
+     "Kích thước",
+     "A4 gấp đôi, A4 gấp ba, A3 gấp đôi"
+    ],
+    [
+     "Chất liệu",
+     "Giấy couche 150 đến 200 gsm"
+    ],
+    [
+     "In",
+     "Hai mặt, nhiều màu"
+    ],
+    [
+     "Gia công",
+     "Cấn gấp, cán màng"
+    ],
+    [
+     "Số lượng",
+     "Nhận đơn lớn, đơn vừa và nhỏ"
+    ],
+    [
+     "Giá",
+     "Liên hệ để nhận báo giá"
+    ]
+   ],
+   "anh": [
+    "p/brochure.jpg"
+   ],
+   "mh": true,
+   "k": "brochure",
+   "vd": [],
+   "nb": 0,
+   "an": false
+  },
+  {
+   "s": "flyer",
+   "dm": "an-pham-quang-cao",
+   "n": "Flyer",
+   "d": "Tờ rơi quảng cáo in số lượng lớn.",
+   "ct": "Tờ rơi phát tại cửa hàng, sự kiện, hội chợ. In offset số lượng lớn để có đơn giá thấp.",
+   "qc": [
+    [
+     "Kích thước",
+     "A4, A5, A6"
+    ],
+    [
+     "Chất liệu",
+     "Giấy couche 100 đến 150 gsm"
+    ],
+    [
+     "In",
+     "Một mặt hoặc hai mặt, nhiều màu"
+    ],
+    [
+     "Số lượng",
+     "Nhận đơn lớn, đơn vừa và nhỏ"
+    ],
+    [
+     "Giá",
+     "Liên hệ để nhận báo giá"
+    ]
+   ],
+   "anh": [
+    "p/flyer.jpg"
+   ],
+   "mh": true,
+   "k": "flyer",
+   "vd": [],
+   "nb": 0,
+   "an": false
+  },
+  {
+   "s": "thiep-moi",
+   "dm": "an-pham-quang-cao",
+   "n": "Thiệp mời",
+   "d": "Thiệp mời sự kiện, khai trương, hội nghị.",
+   "ct": "Thiệp mời khai trương, hội nghị, tiệc tri ân khách hàng. Có thể in kèm bao thư đồng bộ.",
+   "qc": [
+    [
+     "Kích thước",
+     "Phổ biến 10 × 15 cm, 12 × 17 cm"
+    ],
+    [
+     "Chất liệu",
+     "Giấy mỹ thuật hoặc couche 300 gsm"
+    ],
+    [
+     "Gia công",
+     "Ép kim, dập nổi, bế hình"
+    ],
+    [
+     "Kèm theo",
+     "Bao thư cùng tông"
+    ],
+    [
+     "Số lượng",
+     "Nhận đơn lớn, đơn vừa và nhỏ"
+    ],
+    [
+     "Giá",
+     "Liên hệ để nhận báo giá"
+    ]
+   ],
+   "anh": [
+    "p/thiep-moi.jpg"
+   ],
+   "mh": true,
+   "k": "invite",
+   "vd": [],
+   "nb": 0,
+   "an": false
+  },
+  {
+   "s": "menu",
+   "dm": "an-pham-quang-cao",
+   "n": "Menu",
+   "d": "Menu cho nhà hàng, quán cà phê.",
+   "ct": "Menu cho nhà hàng, quán cà phê, từ tờ rời đến menu bồi cứng nhiều trang.",
+   "qc": [
+    [
+     "Kiểu",
+     "Tờ rời, gấp ba, dạng cuốn, bồi cứng"
+    ],
+    [
+     "Kích thước",
+     "A4, A5, A3 gấp hoặc theo yêu cầu"
+    ],
+    [
+     "Chất liệu",
+     "Giấy couche dày, giấy mỹ thuật, giấy nhựa"
+    ],
+    [
+     "Gia công",
+     "Cán màng chống nước, bồi carton, đóng lò xo"
+    ],
+    [
+     "Số lượng",
+     "Nhận đơn lớn, đơn vừa và nhỏ"
+    ],
+    [
+     "Giá",
+     "Liên hệ để nhận báo giá"
+    ]
+   ],
+   "anh": [
+    "p/menu.jpg"
+   ],
+   "mh": true,
+   "k": "menu",
+   "vd": [],
+   "nb": 0,
+   "an": false
+  },
+  {
+   "s": "ho-so-nang-luc",
+   "dm": "an-pham-quang-cao",
+   "n": "Hồ sơ năng lực",
+   "d": "Cuốn giới thiệu doanh nghiệp dùng khi chào thầu, gặp đối tác.",
+   "ct": "Hồ sơ năng lực trình bày lịch sử, năng lực sản xuất và dự án tiêu biểu của doanh nghiệp, dùng khi chào thầu và gặp đối tác.",
+   "qc": [
+    [
+     "Kích thước",
+     "A4"
+    ],
+    [
+     "Bìa",
+     "Giấy dày cán màng hoặc bìa cứng bồi"
+    ],
+    [
+     "Ruột",
+     "Giấy couche 120 đến 150 gsm"
+    ],
+    [
+     "Đóng gáy",
+     "Ghim giữa, keo gáy hoặc lò xo"
+    ],
+    [
+     "Số lượng",
+     "Nhận đơn lớn, đơn vừa và nhỏ"
+    ],
+    [
+     "Giá",
+     "Liên hệ để nhận báo giá"
+    ]
+   ],
+   "anh": [
+    "p/ho-so-nang-luc.jpg"
+   ],
+   "mh": true,
+   "k": "catalogue",
+   "vd": [],
+   "nb": 0,
+   "an": false
+  },
+  {
+   "s": "phieu-qua-tang",
+   "dm": "an-pham-quang-cao",
+   "n": "Phiếu quà tặng, voucher",
+   "d": "Phiếu giảm giá, phiếu quà tặng có số seri và cuống xé.",
+   "ct": "Phiếu quà tặng và phiếu giảm giá cho chương trình khuyến mãi. Mỗi phiếu có thể mang một số seri riêng để đối chiếu.",
+   "qc": [
+    [
+     "Kích thước",
+     "Phổ biến 8 × 18 cm, hoặc theo yêu cầu"
+    ],
+    [
+     "Chất liệu",
+     "Giấy couche 250 đến 300 gsm, giấy mỹ thuật"
+    ],
+    [
+     "Gia công",
+     "Đánh số nhảy, bấm răng cưa xé cuống, ép kim"
+    ],
+    [
+     "Số lượng",
+     "Nhận đơn lớn, đơn vừa và nhỏ"
+    ],
+    [
+     "Giá",
+     "Liên hệ để nhận báo giá"
+    ]
+   ],
+   "anh": [
+    "p/phieu-qua-tang.jpg"
+   ],
+   "mh": true,
+   "k": "voucher",
+   "vd": [],
+   "nb": 0,
+   "an": false
+  },
+  {
+   "s": "the-tich-diem",
+   "dm": "an-pham-quang-cao",
+   "n": "Thẻ tích điểm",
+   "d": "Thẻ giấy cỡ danh thiếp để đóng dấu, tích điểm cho khách quen.",
+   "ct": "Thẻ tích điểm bằng giấy cho quán cà phê, tiệm làm đẹp, cửa hàng. Mặt sau để trơn để đóng dấu hoặc ghi tay.",
+   "qc": [
+    [
+     "Kích thước",
+     "Chuẩn 9 × 5,4 cm"
+    ],
+    [
+     "Chất liệu",
+     "Giấy couche 300 gsm"
+    ],
+    [
+     "Gia công",
+     "Cán màng một mặt, bo góc"
+    ],
+    [
+     "Số lượng",
+     "Nhận đơn lớn, đơn vừa và nhỏ"
+    ],
+    [
+     "Giá",
+     "Liên hệ để nhận báo giá"
+    ]
+   ],
+   "anh": [
+    "p/the-tich-diem.jpg"
+   ],
+   "mh": true,
+   "k": "namecard",
+   "vd": [],
+   "nb": 0,
+   "an": false
+  },
+  {
+   "s": "postcard",
+   "dm": "an-pham-quang-cao",
+   "n": "Postcard",
+   "d": "Bưu thiếp in hình sản phẩm, lời cảm ơn gửi kèm đơn hàng.",
+   "ct": "Postcard in hình sản phẩm hoặc lời cảm ơn, bỏ kèm trong mỗi đơn hàng để khách nhớ thương hiệu.",
+   "qc": [
+    [
+     "Kích thước",
+     "Phổ biến 10 × 15 cm"
+    ],
+    [
+     "Chất liệu",
+     "Giấy couche hoặc ivory 300 gsm"
+    ],
+    [
+     "In",
+     "Hai mặt, nhiều màu"
+    ],
+    [
+     "Số lượng",
+     "Nhận đơn lớn, đơn vừa và nhỏ"
+    ],
+    [
+     "Giá",
+     "Liên hệ để nhận báo giá"
+    ]
+   ],
+   "anh": [
+    "p/postcard.jpg"
+   ],
+   "mh": true,
+   "k": "postcard",
+   "vd": [],
+   "nb": 0,
+   "an": false
+  },
+  {
+   "s": "ve-moi",
+   "dm": "an-pham-quang-cao",
+   "n": "Vé mời sự kiện",
+   "d": "Vé in số thứ tự, có đường răng cưa để xé cuống soát vé.",
+   "ct": "Vé mời, vé vào cổng cho sự kiện, hội thảo, buổi diễn. Cuống vé xé rời giúp kiểm soát lượt vào.",
+   "qc": [
+    [
+     "Kích thước",
+     "Theo thiết kế"
+    ],
+    [
+     "Chất liệu",
+     "Giấy couche 200 đến 300 gsm"
+    ],
+    [
+     "Gia công",
+     "Đánh số nhảy, bấm răng cưa"
+    ],
+    [
+     "Số lượng",
+     "Nhận đơn lớn, đơn vừa và nhỏ"
+    ],
+    [
+     "Giá",
+     "Liên hệ để nhận báo giá"
+    ]
+   ],
+   "anh": [
+    "p/ve-moi.jpg"
+   ],
+   "mh": true,
+   "k": "voucher",
+   "vd": [],
+   "nb": 0,
+   "an": false
+  },
+  {
+   "s": "bang-khen",
+   "dm": "an-pham-quang-cao",
+   "n": "Bằng khen, giấy chứng nhận",
+   "d": "Bằng khen, chứng nhận in trên giấy dày, có thể ép kim.",
+   "ct": "Bằng khen, giấy chứng nhận cho nhân viên, đại lý, học viên. In tên từng người theo danh sách.",
+   "qc": [
+    [
+     "Kích thước",
+     "A4, A5"
+    ],
+    [
+     "Chất liệu",
+     "Giấy mỹ thuật hoặc couche 250 đến 300 gsm"
+    ],
+    [
+     "Gia công",
+     "Ép kim khung viền, logo"
+    ],
+    [
+     "Số lượng",
+     "Nhận đơn lớn, đơn vừa và nhỏ"
+    ],
+    [
+     "Giá",
+     "Liên hệ để nhận báo giá"
+    ]
+   ],
+   "anh": [
+    "p/bang-khen.jpg"
+   ],
+   "mh": true,
+   "k": "cert",
+   "vd": [],
+   "nb": 0,
+   "an": false
+  },
+  {
+   "s": "hop-cung",
+   "dm": "bao-bi",
+   "n": "Hộp cứng",
+   "d": "Hộp bồi bìa cứng cho quà tặng và sản phẩm cao cấp.",
+   "ct": "Hộp cứng làm từ carton dày bồi giấy in bên ngoài, giữ dáng và chịu lực tốt. Bồi bìa cứng là thế mạnh của xưởng Mộc Ấn.",
+   "qc": [
+    [
+     "Kiểu hộp",
+     "Âm dương (nắp rời), nắp nam châm, ngăn kéo"
+    ],
+    [
+     "Vật liệu",
+     "Carton cứng bồi giấy in hoặc giấy mỹ thuật"
+    ],
+    [
+     "Bên trong",
+     "Khay định hình theo sản phẩm"
+    ],
+    [
+     "Gia công",
+     "Cán màng, ép kim, dập nổi logo"
+    ],
+    [
+     "Số lượng",
+     "Nhận đơn lớn, đơn vừa và nhỏ"
+    ],
+    [
+     "Giá",
+     "Liên hệ để nhận báo giá"
+    ]
+   ],
+   "anh": [
+    "p/hop-cung.jpg"
+   ],
+   "mh": true,
+   "k": "hardbox",
+   "vd": [],
+   "nb": 3,
+   "an": false
+  },
+  {
+   "s": "hop-giay",
+   "dm": "bao-bi",
+   "n": "Hộp giấy",
+   "d": "Hộp giấy đựng sản phẩm, in theo thiết kế riêng.",
+   "ct": "Hộp giấy in rồi cấn bế, gấp dán theo khuôn. Nhẹ, xếp phẳng khi vận chuyển, hợp với sản phẩm bán số lượng lớn.",
+   "qc": [
+    [
+     "Kiểu hộp",
+     "Nắp cài, đáy khóa, hộp có cửa sổ"
+    ],
+    [
+     "Chất liệu",
+     "Giấy ivory 300 đến 350 gsm, duplex, kraft"
+    ],
+    [
+     "Gia công",
+     "Cán màng, cấn bế, dán, ép kim"
+    ],
+    [
+     "Số lượng",
+     "Nhận đơn lớn, đơn vừa và nhỏ"
+    ],
+    [
+     "Giá",
+     "Liên hệ để nhận báo giá"
+    ]
+   ],
+   "anh": [
+    "p/hop-giay.jpg"
+   ],
+   "mh": true,
+   "k": "box",
+   "vd": [],
+   "nb": 0,
+   "an": false
+  },
+  {
+   "s": "tui-giay",
+   "dm": "bao-bi",
+   "n": "Túi giấy",
+   "d": "Túi giấy in thương hiệu cho cửa hàng và quà tặng.",
+   "ct": "Túi giấy vừa đựng hàng vừa mang thương hiệu ra đường. Kích thước làm theo sản phẩm của bạn.",
+   "qc": [
+    [
+     "Chất liệu",
+     "Giấy couche, ivory hoặc kraft"
+    ],
+    [
+     "Quai",
+     "Dây dù, ruy băng hoặc giấy xoắn"
+    ],
+    [
+     "Gia cố",
+     "Lót bìa ở đáy và miệng túi"
+    ],
+    [
+     "Gia công",
+     "Cán màng, ép kim, dập nổi logo"
+    ],
+    [
+     "Số lượng",
+     "Nhận đơn lớn, đơn vừa và nhỏ"
+    ],
+    [
+     "Giá",
+     "Liên hệ để nhận báo giá"
+    ]
+   ],
+   "anh": [
+    "p/tui-giay.jpg"
+   ],
+   "mh": true,
+   "k": "bag",
+   "vd": [],
+   "nb": 0,
+   "an": false
+  },
+  {
+   "s": "mac-san-pham",
+   "dm": "bao-bi",
+   "n": "Mác sản phẩm, tag treo",
+   "d": "Thẻ treo cho quần áo, trang sức, quà tặng, chai lọ.",
+   "ct": "Mác treo ghi thương hiệu, giá và thông tin sản phẩm. Có thể bế theo hình dáng riêng.",
+   "qc": [
+    [
+     "Kích thước",
+     "Theo thiết kế, phổ biến 4 × 9 cm"
+    ],
+    [
+     "Chất liệu",
+     "Giấy couche 300 gsm, kraft, giấy mỹ thuật"
+    ],
+    [
+     "Gia công",
+     "Đục lỗ, xỏ dây, bo góc, ép kim, bế hình"
+    ],
+    [
+     "Số lượng",
+     "Nhận đơn lớn, đơn vừa và nhỏ"
+    ],
+    [
+     "Giá",
+     "Liên hệ để nhận báo giá"
+    ]
+   ],
+   "anh": [
+    "p/mac-san-pham.jpg"
+   ],
+   "mh": true,
+   "k": "tag",
+   "vd": [],
+   "nb": 0,
+   "an": false
+  },
+  {
+   "s": "lich-de-ban-di-san",
+   "dm": "lich-tet",
+   "n": "Lịch để bàn Di sản Việt Nam",
+   "d": "Concept di sản và văn hóa Việt Nam, in logo và thông tin doanh nghiệp.",
+   "ct": "Bộ mẫu có sẵn về di sản và văn hóa Việt Nam. Doanh nghiệp chỉ cần gửi logo và thông tin để in lên đế lịch.",
+   "qc": [
+    [
+     "Kích thước",
+     "Phổ biến 15 × 20 cm, hoặc theo yêu cầu"
+    ],
+    [
+     "Ruột lịch",
+     "13 tờ (bìa và 12 tháng), in hai mặt, giấy couche hoặc ivory dày"
+    ],
+    [
+     "Đế lịch",
+     "Carton cứng bồi giấy in, dựng chữ A"
+    ],
+    [
+     "Gáy",
+     "Đóng lò xo kép"
+    ],
+    [
+     "Logo trên đế",
+     "In hoặc ép kim"
+    ],
+    [
+     "Số lượng",
+     "Nhận đơn lớn, đơn vừa và nhỏ"
+    ],
+    [
+     "Giá",
+     "Liên hệ để nhận báo giá"
+    ]
+   ],
+   "anh": [
+    "p/lich-de-ban-di-san.jpg"
+   ],
+   "mh": true,
+   "k": "desk",
+   "vd": [
+    "v12",
+    "v00"
+   ],
+   "nb": 1,
+   "an": false
+  },
+  {
+   "s": "lich-de-ban-du-lich",
+   "dm": "lich-tet",
+   "n": "Lịch để bàn Du lịch quốc tế",
+   "d": "Concept phong cảnh du lịch quốc tế cho quà tặng cuối năm.",
+   "ct": "Bộ mẫu có sẵn về phong cảnh du lịch quốc tế, hợp làm quà tặng cuối năm cho khách hàng và đối tác.",
+   "qc": [
+    [
+     "Kích thước",
+     "Phổ biến 15 × 20 cm, hoặc theo yêu cầu"
+    ],
+    [
+     "Ruột lịch",
+     "13 tờ (bìa và 12 tháng), in hai mặt, giấy couche hoặc ivory dày"
+    ],
+    [
+     "Đế lịch",
+     "Carton cứng bồi giấy in, dựng chữ A"
+    ],
+    [
+     "Gáy",
+     "Đóng lò xo kép"
+    ],
+    [
+     "Logo trên đế",
+     "In hoặc ép kim"
+    ],
+    [
+     "Số lượng",
+     "Nhận đơn lớn, đơn vừa và nhỏ"
+    ],
+    [
+     "Giá",
+     "Liên hệ để nhận báo giá"
+    ]
+   ],
+   "anh": [
+    "p/lich-de-ban-du-lich.jpg"
+   ],
+   "mh": true,
+   "k": "deskg",
+   "vd": [
+    "v12"
+   ],
+   "nb": 0,
+   "an": false
+  },
+  {
+   "s": "lich-de-ban-logistics",
+   "dm": "lich-tet",
+   "n": "Lịch để bàn Logistics",
+   "d": "Concept dành riêng cho doanh nghiệp vận tải, giao nhận.",
+   "ct": "Bộ mẫu có sẵn dành cho doanh nghiệp vận tải, giao nhận, xuất nhập khẩu.",
+   "qc": [
+    [
+     "Kích thước",
+     "Phổ biến 15 × 20 cm, hoặc theo yêu cầu"
+    ],
+    [
+     "Ruột lịch",
+     "13 tờ (bìa và 12 tháng), in hai mặt, giấy couche hoặc ivory dày"
+    ],
+    [
+     "Đế lịch",
+     "Carton cứng bồi giấy in, dựng chữ A"
+    ],
+    [
+     "Gáy",
+     "Đóng lò xo kép"
+    ],
+    [
+     "Logo trên đế",
+     "In hoặc ép kim"
+    ],
+    [
+     "Số lượng",
+     "Nhận đơn lớn, đơn vừa và nhỏ"
+    ],
+    [
+     "Giá",
+     "Liên hệ để nhận báo giá"
+    ]
+   ],
+   "anh": [
+    "p/lich-de-ban-logistics.jpg"
+   ],
+   "mh": true,
+   "k": "deskd",
+   "vd": [
+    "v12"
+   ],
+   "nb": 0,
+   "an": false
+  },
+  {
+   "s": "lich-treo-tuong",
+   "dm": "lich-tet",
+   "n": "Lịch treo tường",
+   "d": "Lịch treo in thương hiệu doanh nghiệp, đóng lò xo tại xưởng.",
+   "ct": "Lịch treo tường khổ lớn, hình ảnh nổi bật, hợp với cửa hàng, đại lý và không gian chung.",
+   "qc": [
+    [
+     "Số tờ",
+     "7 tờ hoặc 13 tờ"
+    ],
+    [
+     "Kích thước",
+     "Phổ biến 40 × 60 cm"
+    ],
+    [
+     "Chất liệu",
+     "Giấy couche 150 đến 200 gsm"
+    ],
+    [
+     "Đầu lịch",
+     "Đóng lò xo có móc treo"
+    ],
+    [
+     "Số lượng",
+     "Nhận đơn lớn, đơn vừa và nhỏ"
+    ],
+    [
+     "Giá",
+     "Liên hệ để nhận báo giá"
+    ]
+   ],
+   "anh": [
+    "p/lich-treo-tuong.jpg"
+   ],
+   "mh": true,
+   "k": "wall",
+   "vd": [],
+   "nb": 0,
+   "an": false
+  },
+  {
+   "s": "lich-thiet-ke-rieng",
+   "dm": "lich-tet",
+   "n": "Lịch thiết kế riêng",
+   "d": "Thiết kế theo ý tưởng và nhận diện thương hiệu của từng doanh nghiệp.",
+   "ct": "Thiết kế lịch theo ý tưởng, hình ảnh và nhận diện thương hiệu của từng doanh nghiệp, cho cả lịch để bàn và lịch treo.",
+   "qc": [
+    [
+     "Loại lịch",
+     "Để bàn hoặc treo tường"
+    ],
+    [
+     "Thiết kế",
+     "Theo hình ảnh và màu thương hiệu của doanh nghiệp"
+    ],
+    [
+     "Quy cách",
+     "Kích thước, số tờ, chất liệu theo yêu cầu"
+    ],
+    [
+     "Số lượng",
+     "Nhận đơn lớn, đơn vừa và nhỏ"
+    ],
+    [
+     "Giá",
+     "Liên hệ để nhận báo giá"
+    ]
+   ],
+   "anh": [
+    "p/lich-thiet-ke-rieng.jpg"
+   ],
+   "mh": true,
+   "k": "wall2",
+   "vd": [],
+   "nb": 0,
+   "an": false
+  },
+  {
+   "s": "bao-li-xi",
+   "dm": "lich-tet",
+   "n": "Bao lì xì",
+   "d": "Bao lì xì in logo và thiết kế riêng của doanh nghiệp.",
+   "ct": "Bao lì xì in logo là món quà Tết gọn nhẹ, thường đặt cùng đợt với lịch để bàn.",
+   "qc": [
+    [
+     "Kích thước",
+     "Phổ biến 8 × 16 cm"
+    ],
+    [
+     "Chất liệu",
+     "Giấy couche 150 gsm hoặc giấy mỹ thuật"
+    ],
+    [
+     "Gia công",
+     "Cán màng mờ, ép kim logo, bế và dán thành phẩm"
+    ],
+    [
+     "Số lượng",
+     "Nhận đơn lớn, đơn vừa và nhỏ"
+    ],
+    [
+     "Giá",
+     "Liên hệ để nhận báo giá"
+    ]
+   ],
+   "anh": [
+    "p/bao-li-xi.jpg"
+   ],
+   "mh": true,
+   "k": "lixi",
+   "vd": [],
+   "nb": 0,
+   "an": false
+  },
+  {
+   "s": "tem-nhan-dan",
+   "dm": "tem-nhan",
+   "n": "Tem nhãn dán",
+   "d": "Tem nhãn dán sản phẩm theo kích thước và hình dạng yêu cầu.",
+   "ct": "Tem nhãn dán lên sản phẩm, bao bì, hộp, túi. Bế theo hình dạng yêu cầu, giao dạng tờ hoặc dạng cuộn.",
+   "qc": [
+    [
+     "Chất liệu",
+     "Decal giấy, decal nhựa, decal kraft"
+    ],
+    [
+     "Hình dạng",
+     "Tròn, vuông, oval hoặc bế theo hình"
+    ],
+    [
+     "Giao hàng",
+     "Dạng tờ hoặc dạng cuộn"
+    ],
+    [
+     "Gia công",
+     "Cán màng mờ hoặc bóng"
+    ],
+    [
+     "Số lượng",
+     "Nhận đơn lớn, đơn vừa và nhỏ"
+    ],
+    [
+     "Giá",
+     "Liên hệ để nhận báo giá"
+    ]
+   ],
+   "anh": [
+    "p/tem-nhan-dan.jpg"
+   ],
+   "mh": true,
+   "k": "label",
+   "vd": [],
+   "nb": 0,
+   "an": false
+  },
+  {
+   "s": "decal-giay",
+   "dm": "tem-nhan",
+   "n": "Decal giấy",
+   "d": "Decal giấy in màu cho bao bì và sản phẩm.",
+   "ct": "Decal giấy có chi phí thấp và lên màu đẹp, hợp với sản phẩm khô, hộp giấy, túi giấy.",
+   "qc": [
+    [
+     "Chất liệu",
+     "Decal giấy"
+    ],
+    [
+     "Phù hợp",
+     "Sản phẩm khô, dùng trong nhà"
+    ],
+    [
+     "Gia công",
+     "Cán màng nếu cần chống ẩm, bế theo hình"
+    ],
+    [
+     "Số lượng",
+     "Nhận đơn lớn, đơn vừa và nhỏ"
+    ],
+    [
+     "Giá",
+     "Liên hệ để nhận báo giá"
+    ]
+   ],
+   "anh": [
+    "p/decal-giay.jpg"
+   ],
+   "mh": true,
+   "k": "decal",
+   "vd": [],
+   "nb": 0,
+   "an": false
+  },
+  {
+   "s": "tem-kraft",
+   "dm": "tem-nhan",
+   "n": "Tem kraft",
+   "d": "Tem giấy kraft cho sản phẩm thủ công, thực phẩm, quà tặng.",
+   "ct": "Tem giấy kraft màu nâu mộc, hợp với sản phẩm thủ công, cà phê, trà, bánh, quà tặng.",
+   "qc": [
+    [
+     "Chất liệu",
+     "Decal giấy kraft"
+    ],
+    [
+     "Thiết kế",
+     "Nên dùng ít màu, nét đậm"
+    ],
+    [
+     "Gia công",
+     "Bế theo hình"
+    ],
+    [
+     "Số lượng",
+     "Nhận đơn lớn, đơn vừa và nhỏ"
+    ],
+    [
+     "Giá",
+     "Liên hệ để nhận báo giá"
+    ]
+   ],
+   "anh": [
+    "p/tem-kraft.jpg"
+   ],
+   "mh": true,
+   "k": "kraft",
+   "vd": [],
+   "nb": 0,
+   "an": false
+  },
+  {
+   "s": "decal-nhua",
+   "dm": "tem-nhan",
+   "n": "Decal nhựa",
+   "d": "Tem nhựa chống nước, khó rách, có loại trắng sữa và trong suốt.",
+   "ct": "Decal nhựa chịu nước và khó rách, hợp với chai lọ, mỹ phẩm, đồ uống, sản phẩm để tủ lạnh.",
+   "qc": [
+    [
+     "Chất liệu",
+     "Decal nhựa trắng sữa hoặc trong suốt"
+    ],
+    [
+     "Phù hợp",
+     "Chai lọ, mỹ phẩm, đồ uống, đồ đông lạnh"
+    ],
+    [
+     "Gia công",
+     "Cán màng, bế theo hình"
+    ],
+    [
+     "Số lượng",
+     "Nhận đơn lớn, đơn vừa và nhỏ"
+    ],
+    [
+     "Giá",
+     "Liên hệ để nhận báo giá"
+    ]
+   ],
+   "anh": [
+    "p/decal-nhua.jpg"
+   ],
+   "mh": true,
+   "k": "label",
+   "vd": [],
+   "nb": 0,
+   "an": false
+  },
+  {
+   "s": "tem-xi",
+   "dm": "tem-nhan",
+   "n": "Tem xi bạc, xi vàng",
+   "d": "Tem có bề mặt ánh kim, tạo cảm giác cao cấp cho sản phẩm.",
+   "ct": "Tem xi có lớp nền ánh bạc hoặc ánh vàng, làm nổi bật logo trên mỹ phẩm, thực phẩm chức năng, quà tặng.",
+   "qc": [
+    [
+     "Chất liệu",
+     "Decal xi bạc hoặc xi vàng"
+    ],
+    [
+     "Phù hợp",
+     "Mỹ phẩm, thực phẩm chức năng, quà tặng"
+    ],
+    [
+     "Gia công",
+     "Bế theo hình"
+    ],
+    [
+     "Số lượng",
+     "Nhận đơn lớn, đơn vừa và nhỏ"
+    ],
+    [
+     "Giá",
+     "Liên hệ để nhận báo giá"
+    ]
+   ],
+   "anh": [
+    "p/tem-xi.jpg"
+   ],
+   "mh": true,
+   "k": "decal",
+   "vd": [],
+   "nb": 0,
+   "an": false
+  },
+  {
+   "s": "tem-vo",
+   "dm": "tem-nhan",
+   "n": "Tem vỡ bảo hành",
+   "d": "Tem bóc ra là vỡ vụn, dùng niêm phong và bảo hành.",
+   "ct": "Tem vỡ không thể bóc nguyên vẹn, dùng dán niêm phong sản phẩm và làm tem bảo hành cho thiết bị.",
+   "qc": [
+    [
+     "Chất liệu",
+     "Decal vỡ"
+    ],
+    [
+     "Nội dung in",
+     "Logo, số seri, ngày bảo hành"
+    ],
+    [
+     "Phù hợp",
+     "Niêm phong hộp, bảo hành thiết bị"
+    ],
+    [
+     "Số lượng",
+     "Nhận đơn lớn, đơn vừa và nhỏ"
+    ],
+    [
+     "Giá",
+     "Liên hệ để nhận báo giá"
+    ]
+   ],
+   "anh": [
+    "p/tem-vo.jpg"
+   ],
+   "mh": true,
+   "k": "decal",
+   "vd": [],
+   "nb": 0,
+   "an": false
+  },
+  {
+   "s": "boi-lich-ban",
+   "dm": "gia-cong-sau-in",
+   "n": "Bồi lịch bàn",
+   "d": "Bồi đế lịch bàn bằng máy bồi mặt ngoài và đắp mặt trong.",
+   "ct": "",
+   "qc": [
+    [
+     "Hình thức",
+     "Gia công theo yêu cầu"
+    ],
+    [
+     "Số lượng",
+     "Nhận đơn lớn, đơn vừa và nhỏ"
+    ],
+    [
+     "Nơi thực hiện",
+     "Xưởng Mộc Ấn, Tân Tạo, TP.HCM"
+    ],
+    [
+     "Giá",
+     "Liên hệ để nhận báo giá"
+    ]
+   ],
+   "anh": [
+    "p/boi-lich-ban.jpg"
+   ],
+   "mh": true,
+   "k": "lam2",
+   "vd": [
+    "v12",
+    "v00",
+    "v11"
+   ],
+   "nb": 0,
+   "an": false
+  },
+  {
+   "s": "boi-bia-cung",
+   "dm": "gia-cong-sau-in",
+   "n": "Bồi bìa cứng",
+   "d": "Bồi bìa cứng cho sổ, hộp và ấn phẩm cao cấp.",
+   "ct": "",
+   "qc": [
+    [
+     "Hình thức",
+     "Gia công theo yêu cầu"
+    ],
+    [
+     "Số lượng",
+     "Nhận đơn lớn, đơn vừa và nhỏ"
+    ],
+    [
+     "Nơi thực hiện",
+     "Xưởng Mộc Ấn, Tân Tạo, TP.HCM"
+    ],
+    [
+     "Giá",
+     "Liên hệ để nhận báo giá"
+    ]
+   ],
+   "anh": [
+    "p/boi-bia-cung.jpg"
+   ],
+   "mh": true,
+   "k": "lam",
+   "vd": [
+    "v07",
+    "v06"
+   ],
+   "nb": 2,
+   "an": false
+  },
+  {
+   "s": "dong-lo",
+   "dm": "gia-cong-sau-in",
+   "n": "Đóng lỗ",
+   "d": "Đóng lỗ ruột sổ, lịch và ấn phẩm giấy, chú trọng vị trí lỗ chính xác.",
+   "ct": "",
+   "qc": [
+    [
+     "Hình thức",
+     "Gia công theo yêu cầu"
+    ],
+    [
+     "Số lượng",
+     "Nhận đơn lớn, đơn vừa và nhỏ"
+    ],
+    [
+     "Nơi thực hiện",
+     "Xưởng Mộc Ấn, Tân Tạo, TP.HCM"
+    ],
+    [
+     "Giá",
+     "Liên hệ để nhận báo giá"
+    ]
+   ],
+   "anh": [
+    "p/dong-lo.jpg"
+   ],
+   "mh": true,
+   "k": "punch",
+   "vd": [
+    "v03",
+    "v02"
+   ],
+   "nb": 0,
+   "an": false
+  },
+  {
+   "s": "dong-cuon-lo-xo",
+   "dm": "gia-cong-sau-in",
+   "n": "Đóng cuốn lò xo",
+   "d": "Đóng lò xo theo yêu cầu, thành phẩm đồng đều.",
+   "ct": "",
+   "qc": [
+    [
+     "Hình thức",
+     "Gia công theo yêu cầu"
+    ],
+    [
+     "Số lượng",
+     "Nhận đơn lớn, đơn vừa và nhỏ"
+    ],
+    [
+     "Nơi thực hiện",
+     "Xưởng Mộc Ấn, Tân Tạo, TP.HCM"
+    ],
+    [
+     "Giá",
+     "Liên hệ để nhận báo giá"
+    ]
+   ],
+   "anh": [
+    "p/dong-cuon-lo-xo.jpg"
+   ],
+   "mh": true,
+   "k": "spiral",
+   "vd": [
+    "v04",
+    "v05"
+   ],
+   "nb": 0,
+   "an": false
+  },
+  {
+   "s": "may-boi-tu-dong",
+   "dm": "may-moc",
+   "n": "Máy bồi tự động",
+   "d": "Máy bồi mặt ngoài và đắp mặt trong cho lịch bàn, bìa cứng.",
+   "ct": "",
+   "qc": [
+    [
+     "Nguồn gốc",
+     "Máy móc độc quyền của Mộc Ấn, vận hành tại xưởng"
+    ],
+    [
+     "Công đoạn",
+     "Gia công sau in"
+    ],
+    [
+     "Thông số kỹ thuật",
+     "Đang cập nhật"
+    ],
+    [
+     "Tư vấn",
+     "Liên hệ hotline kinh doanh"
+    ]
+   ],
+   "anh": [
+    "p/may-boi-tu-dong.jpg"
+   ],
+   "mh": true,
+   "k": "mboi",
+   "vd": [
+    "v09",
+    "v08",
+    "v07"
+   ],
+   "nb": 0,
+   "an": false
+  },
+  {
+   "s": "robot-boi-tu-dong",
+   "dm": "may-moc",
+   "n": "Robot bồi tự động",
+   "d": "Robot gắp bìa cứng và đặt lên giấy bồi đã phủ keo.",
+   "ct": "",
+   "qc": [
+    [
+     "Nguồn gốc",
+     "Máy móc độc quyền của Mộc Ấn, vận hành tại xưởng"
+    ],
+    [
+     "Công đoạn",
+     "Gia công sau in"
+    ],
+    [
+     "Thông số kỹ thuật",
+     "Đang cập nhật"
+    ],
+    [
+     "Tư vấn",
+     "Liên hệ hotline kinh doanh"
+    ]
+   ],
+   "anh": [
+    "p/robot-boi-tu-dong.jpg"
+   ],
+   "mh": true,
+   "k": "robot",
+   "vd": [
+    "v10",
+    "v06",
+    "v00"
+   ],
+   "nb": 0,
+   "an": false
+  },
+  {
+   "s": "dau-keo-boi-nhiet",
+   "dm": "may-moc",
+   "n": "Đầu keo bồi nhiệt tự động",
+   "d": "Đầu phủ keo nhiệt tự động cho công đoạn bồi.",
+   "ct": "",
+   "qc": [
+    [
+     "Nguồn gốc",
+     "Máy móc độc quyền của Mộc Ấn, vận hành tại xưởng"
+    ],
+    [
+     "Công đoạn",
+     "Gia công sau in"
+    ],
+    [
+     "Thông số kỹ thuật",
+     "Đang cập nhật"
+    ],
+    [
+     "Tư vấn",
+     "Liên hệ hotline kinh doanh"
+    ]
+   ],
+   "anh": [
+    "p/dau-keo-boi-nhiet.jpg"
+   ],
+   "mh": true,
+   "k": "glue",
+   "vd": [],
+   "nb": 0,
+   "an": false
+  },
+  {
+   "s": "bang-tai-tu-dong",
+   "dm": "may-moc",
+   "n": "Băng tải tự động",
+   "d": "Băng tải nối các công đoạn, đưa thành phẩm ra khu đóng gói.",
+   "ct": "",
+   "qc": [
+    [
+     "Nguồn gốc",
+     "Máy móc độc quyền của Mộc Ấn, vận hành tại xưởng"
+    ],
+    [
+     "Công đoạn",
+     "Gia công sau in"
+    ],
+    [
+     "Thông số kỹ thuật",
+     "Đang cập nhật"
+    ],
+    [
+     "Tư vấn",
+     "Liên hệ hotline kinh doanh"
+    ]
+   ],
+   "anh": [
+    "p/bang-tai-tu-dong.jpg"
+   ],
+   "mh": true,
+   "k": "conveyor",
+   "vd": [
+    "v11",
+    "v09"
+   ],
+   "nb": 0,
+   "an": false
+  },
+  {
+   "s": "may-dong-cuon-lo-xo",
+   "dm": "may-moc",
+   "n": "Máy đóng cuốn lò xo chuyên nghiệp",
+   "d": "Máy đóng cuốn lò xo cho sổ và lịch.",
+   "ct": "",
+   "qc": [
+    [
+     "Nguồn gốc",
+     "Máy móc độc quyền của Mộc Ấn, vận hành tại xưởng"
+    ],
+    [
+     "Công đoạn",
+     "Gia công sau in"
+    ],
+    [
+     "Thông số kỹ thuật",
+     "Đang cập nhật"
+    ],
+    [
+     "Tư vấn",
+     "Liên hệ hotline kinh doanh"
+    ]
+   ],
+   "anh": [
+    "p/may-dong-cuon-lo-xo.jpg"
+   ],
+   "mh": true,
+   "k": "binder",
+   "vd": [
+    "v05",
+    "v04"
+   ],
+   "nb": 0,
+   "an": false
+  }
+ ],
+ "bai_viet": [
+  {
+   "s": "chuan-bi-file-in",
+   "t": "Chuẩn bị file in đúng chuẩn trước khi gửi xưởng",
+   "c": "Thiết kế",
+   "d": "Năm điểm cần kiểm tra để bản in ra đúng màu, đúng kích thước và không bị cắt mất nội dung.",
+   "k": "flyer",
+   "anh": "",
+   "nd": "File gửi in khác với file xem trên màn hình. Kiểm tra trước năm điểm dưới đây giúp rút ngắn thời gian duyệt mẫu và tránh phải in lại.\n\n## Năm điểm cần kiểm tra\n\n- Hệ màu CMYK. Màn hình hiển thị bằng RGB, máy in dùng mực CMYK, nên file RGB khi in thường bị lệch màu.\n- Độ phân giải ảnh khoảng 300 dpi ở kích thước in thật.\n- Chừa lề xén (bleed) 2 đến 3 mm mỗi cạnh để khi cắt không lộ viền trắng.\n- Giữ chữ và logo cách mép cắt ít nhất 3 đến 5 mm.\n- Chuyển chữ thành đường nét (outline) hoặc gửi kèm font, xuất file PDF.\n\nNếu chưa có file thiết kế, bạn có thể chọn mẫu có sẵn hoặc đặt thiết kế riêng tại Mộc Ấn.",
+   "ngay": "",
+   "an": false
+  },
+  {
+   "s": "boi-bia-cung-la-gi",
+   "t": "Bồi bìa cứng là gì và dùng cho sản phẩm nào",
+   "c": "Gia công sau in",
+   "d": "Công đoạn tạo nên độ cứng cáp cho đế lịch bàn, bìa sổ và hộp quà.",
+   "k": "lam",
+   "anh": "",
+   "nd": "Bồi bìa cứng là công đoạn dán tờ giấy đã in lên tấm carton cứng, sau đó gấp mép để bọc kín cạnh. Thành phẩm vừa có hình in sắc nét, vừa cứng và đứng dáng.\n\n## Sản phẩm thường dùng bồi bìa cứng\n\n- Đế lịch để bàn\n- Bìa sổ tay, notebook bìa cứng\n- Hộp cứng đựng quà tặng\n- Bìa menu, bìa hồ sơ cao cấp\n\n## Điều quyết định chất lượng\n\nTấm bìa phải nằm đúng vị trí trên tờ giấy bồi, keo phủ đều và mép gấp phẳng. Lệch vài milimet là hình in bị xô, cạnh hộp không vuông. Đây là lý do Mộc Ấn đầu tư máy bồi và robot bồi tự động cho công đoạn này.",
+   "ngay": "",
+   "an": false
+  },
+  {
+   "s": "chon-lich-tet-doanh-nghiep",
+   "t": "Chọn kiểu lịch Tết cho doanh nghiệp",
+   "c": "Lịch Tết",
+   "d": "Lịch để bàn hay lịch treo tường, mẫu có sẵn hay thiết kế riêng.",
+   "k": "desk",
+   "anh": "",
+   "nd": "Lịch Tết là món quà nằm trên bàn làm việc của khách hàng suốt một năm. Chọn đúng kiểu lịch giúp thương hiệu được nhìn thấy mỗi ngày.\n\n## Lịch để bàn\n\nGọn, hợp với khách hàng văn phòng. Đế lịch bồi bìa cứng, ruột đóng lò xo. Phần đế là nơi đặt logo và thông tin liên hệ.\n\n## Lịch treo tường\n\nKhổ lớn, hình ảnh nổi bật, hợp với cửa hàng, đại lý và không gian chung.\n\n## Mẫu có sẵn hay thiết kế riêng\n\nMẫu có sẵn theo chủ đề giúp tiết kiệm thời gian và chi phí thiết kế. Thiết kế riêng phù hợp khi doanh nghiệp muốn lịch mang đúng nhận diện thương hiệu. Mùa in lịch cao điểm vào cuối năm, nên chốt mẫu càng sớm càng chủ động tiến độ.",
+   "ngay": "",
+   "an": false
+  },
+  {
+   "s": "cac-kieu-dong-so",
+   "t": "Sổ lò xo và sổ bìa cứng khác nhau ở đâu",
+   "c": "Ấn phẩm văn phòng",
+   "d": "So sánh hai kiểu sổ phổ biến làm quà tặng doanh nghiệp.",
+   "k": "notebook",
+   "anh": "",
+   "nd": "Hai kiểu sổ được doanh nghiệp đặt nhiều nhất là sổ lò xo và sổ bìa cứng. Mỗi kiểu hợp với một cách dùng.\n\n## Sổ lò xo\n\nRuột sổ được đóng lỗ rồi luồn lò xo. Sổ mở phẳng 360 độ, dễ viết, dễ xé trang. Hợp với sổ ghi chép hằng ngày, sổ hội nghị, sổ đào tạo.\n\n## Sổ bìa cứng\n\nBìa được bồi lên carton cứng nên chắc tay và sang hơn. Hợp làm quà tặng đối tác, sổ kỷ niệm, notebook cao cấp.\n\nCó thể kết hợp cả hai: bìa cứng đóng lò xo, vừa bền vừa mở phẳng được.",
+   "ngay": "",
+   "an": false
+  },
+  {
+   "s": "hop-cung-hay-hop-giay",
+   "t": "Hộp cứng hay hộp giấy: chọn loại nào cho sản phẩm",
+   "c": "Bao bì",
+   "d": "Cân nhắc giữa độ sang, độ bền và chi phí khi làm bao bì.",
+   "k": "hardbox",
+   "anh": "",
+   "nd": "Bao bì là thứ khách hàng chạm vào đầu tiên. Hộp cứng và hộp giấy khác nhau về cấu tạo, cảm giác cầm và chi phí.\n\n## Hộp cứng\n\nLàm từ carton cứng bồi giấy in bên ngoài. Hộp giữ dáng, chịu lực tốt, tạo cảm giác cao cấp. Hợp với quà tặng, sản phẩm giá trị cao, bộ quà Tết.\n\n## Hộp giấy\n\nLàm từ giấy bìa in rồi cấn bế, gấp dán. Nhẹ, xếp phẳng khi vận chuyển, chi phí thấp hơn. Hợp với sản phẩm bán số lượng lớn.\n\nNếu chưa chắc nên chọn loại nào, bạn cho Mộc Ấn biết sản phẩm, số lượng và ngân sách để được tư vấn.",
+   "ngay": "",
+   "an": false
+  },
+  {
+   "s": "in-catalogue",
+   "t": "In catalogue: chọn số trang, giấy và kiểu đóng gáy",
+   "c": "Ấn phẩm quảng cáo",
+   "d": "Ba quyết định ảnh hưởng nhiều nhất đến giá và cảm giác cầm của một cuốn catalogue.",
+   "k": "catalogue",
+   "anh": "",
+   "nd": "Catalogue là ấn phẩm khách hàng giữ lại lâu nhất, nên đáng để tính kỹ ba điểm sau trước khi đặt in.\n\n## Số trang và kiểu đóng gáy\n\n- Đóng ghim giữa: hợp với cuốn mỏng. Số trang phải chia hết cho 4 vì mỗi tờ gấp đôi tạo ra 4 trang.\n- Dán keo gáy: hợp với cuốn dày, gáy vuông, in được chữ trên gáy.\n- Đóng lò xo: mở phẳng được, hợp với catalogue kỹ thuật, bảng mẫu, tài liệu tra cứu.\n\n## Giấy bìa và giấy ruột\n\nBìa thường dùng giấy dày hơn ruột để cuốn đứng dáng. Giấy couche cho hình ảnh tươi, sắc nét. Giấy không tráng phủ cho cảm giác mộc, dễ viết lên.\n\n## Gia công bìa\n\nCán màng mờ hoặc bóng giúp bìa bền và chống trầy. Có thể thêm phủ UV định hình, ép kim hoặc dập nổi logo để tạo điểm nhấn.",
+   "ngay": "",
+   "an": false
+  },
+  {
+   "s": "in-tui-giay",
+   "t": "In túi giấy: chọn giấy, quai và cách gia công",
+   "c": "Bao bì",
+   "d": "Túi giấy vừa đựng hàng vừa mang thương hiệu ra đường. Chọn sao cho bền và đẹp.",
+   "k": "bag",
+   "anh": "",
+   "nd": "Một chiếc túi giấy tốt cần đủ chắc để đựng hàng và đủ đẹp để khách muốn dùng lại.\n\n## Chọn giấy\n\n- Giấy kraft: màu nâu mộc, dai, hợp với thương hiệu thủ công, thực phẩm, thời trang.\n- Giấy ivory, couche: bề mặt trắng mịn, in hình sắc nét, hợp với mỹ phẩm, quà tặng.\n- Sản phẩm càng nặng thì giấy càng cần dày, đáy túi nên lót thêm bìa.\n\n## Chọn quai\n\nQuai dây dù, dây ruy băng cho cảm giác cao cấp. Quai giấy xoắn tiết kiệm hơn và hợp với túi kraft.\n\n## Gia công\n\nCán màng giúp túi chống ẩm và giữ màu. Ép kim hoặc dập nổi logo làm túi nổi bật mà không cần in nhiều màu.",
+   "ngay": "",
+   "an": false
+  },
+  {
+   "s": "chon-chat-lieu-tem-nhan",
+   "t": "Tem nhãn: decal giấy, decal nhựa hay tem kraft",
+   "c": "Tem nhãn",
+   "d": "Chọn chất liệu tem theo nơi dán và điều kiện sử dụng của sản phẩm.",
+   "k": "decal",
+   "anh": "",
+   "nd": "Cùng một mẫu thiết kế, tem in trên chất liệu khác nhau sẽ có độ bền và cảm giác khác nhau. Hãy chọn theo nơi tem được dán.\n\n## Decal giấy\n\nChi phí thấp, in màu đẹp. Hợp với sản phẩm khô, dùng trong nhà, hộp giấy, túi giấy. Không hợp với môi trường ẩm ướt nếu không cán màng.\n\n## Decal nhựa\n\nChống nước, khó rách. Hợp với chai lọ, mỹ phẩm, đồ uống, sản phẩm để tủ lạnh. Có loại trắng sữa và loại trong suốt.\n\n## Tem kraft\n\nMàu nâu mộc tự nhiên, hợp với sản phẩm thủ công, cà phê, trà, bánh, quà tặng. Nên dùng thiết kế ít màu, nét đậm.\n\nNgoài chất liệu, bạn cần chọn kiểu bế: bế theo hình dạng tem hay cắt rời từng chiếc, giao dạng tờ hay dạng cuộn.",
+   "ngay": "",
+   "an": false
+  }
+ ],
+ "khuyen_mai": [],
+ "video": [
+  {
+   "id": "v12",
+   "t": "Bồi đế lịch bàn, 26 cái mỗi phút",
+   "g": "boi",
+   "d": "1:11",
+   "src": "v/v12.mp4",
+   "poster": "v/v12.jpg",
+   "tc": 1,
+   "an": false
+  },
+  {
+   "id": "v00",
+   "t": "Mùa lịch để bàn: robot đặt bìa lên tờ lịch",
+   "g": "boi",
+   "d": "2:28",
+   "src": "v/v00.mp4",
+   "poster": "v/v00.jpg",
+   "tc": 0,
+   "an": false
+  },
+  {
+   "id": "v07",
+   "t": "Gia công bồi bìa sách",
+   "g": "boi",
+   "d": "1:29",
+   "src": "v/v07.mp4",
+   "poster": "v/v07.jpg",
+   "tc": 3,
+   "an": false
+  },
+  {
+   "id": "v06",
+   "t": "Bồi đế bánh kem: gắp, xoay, đặt",
+   "g": "boi",
+   "d": "0:45",
+   "src": "v/v06.mp4",
+   "poster": "v/v06.jpg",
+   "tc": 0,
+   "an": false
+  },
+  {
+   "id": "v09",
+   "t": "Dây chuyền bồi với robot và băng tải",
+   "g": "boi",
+   "d": "1:04",
+   "src": "v/v09.mp4",
+   "poster": "v/v09.jpg",
+   "tc": 0,
+   "an": false
+  },
+  {
+   "id": "v10",
+   "t": "Robot gắp bìa trên dây chuyền bồi",
+   "g": "boi",
+   "d": "1:08",
+   "src": "v/v10.mp4",
+   "poster": "v/v10.jpg",
+   "tc": 2,
+   "an": false
+  },
+  {
+   "id": "v11",
+   "t": "Robot và băng tải bồi đế lịch",
+   "g": "boi",
+   "d": "1:28",
+   "src": "v/v11.mp4",
+   "poster": "v/v11.jpg",
+   "tc": 0,
+   "an": false
+  },
+  {
+   "id": "v08",
+   "t": "Cận cảnh cụm trục máy bồi",
+   "g": "boi",
+   "d": "0:30",
+   "src": "v/v08.mp4",
+   "poster": "v/v08.jpg",
+   "tc": 0,
+   "an": false
+  },
+  {
+   "id": "v02",
+   "t": "Quy trình làm sổ lò xo tại Mộc Ấn",
+   "g": "so",
+   "d": "1:28",
+   "src": "v/v02.mp4",
+   "poster": "v/v02.jpg",
+   "tc": 4,
+   "an": false
+  },
+  {
+   "id": "v05",
+   "t": "Máy đóng cuốn lò xo đang chạy",
+   "g": "so",
+   "d": "0:22",
+   "src": "v/v05.mp4",
+   "poster": "v/v05.jpg",
+   "tc": 5,
+   "an": false
+  },
+  {
+   "id": "v04",
+   "t": "Gia công sổ tay, lịch để bàn: đóng lò xo",
+   "g": "so",
+   "d": "0:40",
+   "src": "v/v04.mp4",
+   "poster": "v/v04.jpg",
+   "tc": 0,
+   "an": false
+  },
+  {
+   "id": "v03",
+   "t": "Đục lỗ ruột sổ",
+   "g": "so",
+   "d": "0:27",
+   "src": "v/v03.mp4",
+   "poster": "v/v03.jpg",
+   "tc": 0,
+   "an": false
+  }
+ ],
+ "khach": [
+  {
+   "s": "bidv",
+   "n": "BIDV",
+   "l": "Ngân hàng",
+   "logo": "",
+   "an": false
+  },
+  {
+   "s": "volvo",
+   "n": "Volvo",
+   "l": "Ô tô",
+   "logo": "",
+   "an": false
+  },
+  {
+   "s": "novaland",
+   "n": "Novaland",
+   "l": "Bất động sản",
+   "logo": "",
+   "an": false
+  },
+  {
+   "s": "techcombank",
+   "n": "Techcombank",
+   "l": "Ngân hàng",
+   "logo": "",
+   "an": false
+  },
+  {
+   "s": "toyota",
+   "n": "Toyota",
+   "l": "Ô tô",
+   "logo": "",
+   "an": false
+  },
+  {
+   "s": "grand-hotel",
+   "n": "Grand Hotel",
+   "l": "Khách sạn",
+   "logo": "",
+   "an": false
+  },
+  {
+   "s": "sacombank",
+   "n": "Sacombank",
+   "l": "Ngân hàng",
+   "logo": "",
+   "an": false
+  },
+  {
+   "s": "mazda",
+   "n": "Mazda",
+   "l": "Ô tô",
+   "logo": "",
+   "an": false
+  },
+  {
+   "s": "hung-thinh",
+   "n": "Hưng Thịnh",
+   "l": "Bất động sản",
+   "logo": "",
+   "an": false
+  },
+  {
+   "s": "bong-bach-tuyet",
+   "n": "Bông Bạch Tuyết",
+   "l": "Y tế",
+   "logo": "",
+   "an": false
+  },
+  {
+   "s": "nha-thuoc-long-chau",
+   "n": "Nhà thuốc Long Châu",
+   "l": "Dược phẩm",
+   "logo": "",
+   "an": false
+  }
+ ],
+ "hoi_dap": [
+  {
+   "s": "hd-1",
+   "q": "Mộc Ấn có nhận đơn số lượng ít không?",
+   "a": "Có. Xưởng nhận cả đơn số lượng lớn lẫn đơn vừa và nhỏ. Bạn cho biết số lượng cần, bộ phận kinh doanh sẽ báo giá theo đúng số lượng đó. Số lượng càng nhiều thì đơn giá mỗi sản phẩm càng thấp.",
+   "an": false
+  },
+  {
+   "s": "hd-2",
+   "q": "Cần gửi thông tin gì để nhận báo giá?",
+   "a": "Tên sản phẩm, số lượng, kích thước, loại giấy mong muốn và thời gian cần hàng. Nếu đã có file thiết kế hoặc mẫu tham khảo, bạn gửi kèm qua Zalo hoặc email để báo giá sát hơn.",
+   "an": false
+  },
+  {
+   "s": "hd-3",
+   "q": "Tôi chưa có mẫu thiết kế thì làm thế nào?",
+   "a": "Mộc Ấn có thư viện mẫu lịch và ấn phẩm theo chủ đề để bạn chọn. Xưởng cũng nhận thiết kế riêng theo ý tưởng và nhận diện thương hiệu của doanh nghiệp.",
+   "an": false
+  },
+  {
+   "s": "hd-4",
+   "q": "File thiết kế gửi in cần định dạng nào?",
+   "a": "Tốt nhất là file PDF hoặc file gốc AI, PSD, CorelDRAW. File dùng hệ màu CMYK, ảnh khoảng 300 dpi, chừa lề xén 2 đến 3 mm mỗi cạnh và chuyển chữ thành đường nét hoặc gửi kèm font.",
+   "an": false
+  },
+  {
+   "s": "hd-5",
+   "q": "Thời gian sản xuất mất bao lâu?",
+   "a": "Tùy sản phẩm và số lượng. Ấn phẩm in xong là cắt thành phẩm như namecard, tờ rơi thường nhanh. Sản phẩm cần gia công như lịch bàn, sổ lò xo, hộp cứng cần thêm thời gian bồi, đóng và chờ keo khô. Thời gian cụ thể được ghi trong báo giá của từng đơn.",
+   "an": false
+  },
+  {
+   "s": "hd-6",
+   "q": "Tôi có được duyệt mẫu trước khi in hàng loạt không?",
+   "a": "Có. Trước khi in, Mộc Ấn gửi file thiết kế hoàn chỉnh để bạn duyệt nội dung và bố cục. Mộc Ấn cũng nhận làm mẫu thật theo yêu cầu trước khi sản xuất. Với những mẫu khó, xưởng có tính phí làm mẫu.",
+   "an": false
+  },
+  {
+   "s": "hd-7",
+   "q": "Màu in ra có giống màu trên màn hình không?",
+   "a": "Màu in thường lệch nhẹ so với màn hình, vì màn hình phát sáng theo hệ RGB còn máy in dùng mực CMYK, và mỗi loại giấy cũng lên màu khác nhau. Nếu màu thương hiệu cần thật chuẩn, bạn nên gửi mã màu hoặc mẫu in cũ để xưởng canh theo.",
+   "an": false
+  },
+  {
+   "s": "hd-8",
+   "q": "Thanh toán như thế nào?",
+   "a": "Bạn có thể thanh toán bằng tiền mặt hoặc chuyển khoản. Đơn hàng cần đặt cọc trước khi sản xuất, mức đặt cọc được ghi rõ trong báo giá.",
+   "an": false
+  },
+  {
+   "s": "hd-9",
+   "q": "Mộc Ấn giao hàng ở khu vực nào?",
+   "a": "Xưởng phục vụ trực tiếp Quận Tân Bình, Quận 11, Quận 10, Quận Tân Phú và nhận đơn từ các khu vực khác. Mộc Ấn có đội giao nhận riêng. Đơn ở tỉnh được gửi qua chành xe hoặc đơn vị vận chuyển.",
+   "an": false
+  },
+  {
+   "s": "hd-10",
+   "q": "Mộc Ấn có nhận gia công riêng phần bồi, đóng lò xo không?",
+   "a": "Có. Xưởng nhận gia công bồi lịch bàn, bồi bìa cứng, đóng lỗ và đóng cuốn lò xo theo yêu cầu, và nhận gia công cho tất cả các xưởng in khác.",
+   "an": false
+  },
+  {
+   "s": "hd-11",
+   "q": "Giờ làm việc của Mộc Ấn?",
+   "a": "8:30 – 17:30 từ Thứ 2 đến Thứ 7. Nghỉ Chủ nhật, ngày lễ và Tết.",
+   "an": false
+  }
+ ]
+}
